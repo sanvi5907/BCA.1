@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Background Image</title>
+    <style>
+        body {
+            background-image: url('https://cdn.theatlantic.com/thumbor/Ll-QTKiXVh_8Advzvaaixe1VEdE=/426x167:7076x3908/960x540/media/img/mt/2017/10/downloadAsset/original.jpg');
+            background-size: cover;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <h1>Hello World</h1>
+    <p>This is text over a background image.</p>
+    <p>HTML is fun to learn!</p>
+</body>
+</html>

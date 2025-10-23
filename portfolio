@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sanvi Shaw | Creative Designer & Developer</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header id="header">
+        <nav class="navbar">
+            <div class="container">
+                <a href="#home" class="nav-logo">Sanvi Shaw</a>
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+                    <li class="nav-item"><a href="#resume" class="nav-link">Resume</a></li>
+                    <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1 class="fade-in">Sanvi Shaw</h1>
+                <p class="fade-in">Creative Designer & Developer</p>
+                <a href="#projects" class="cta-button fade-in">View My Work</a>
+            </div>
+        </section>
+
+        <section id="about" class="container section">
+            <h2 class="section-title fade-in">About Me</h2>
+            <div class="about-content fade-in">
+                <div class="about-image">
+                    <div class="profile-pic-placeholder"></div>
+                </div>
+                <div class="about-text">
+                    <p>Hello! I'm Sanvi, a passionate designer and developer with a knack for creating clean, elegant, and user-centric digital experiences. I love bringing ideas to life, from the initial concept to a fully functional product.</p>
+                    <h3>My Skills</h3>
+                    <div class="skills-list">
+                        <span class="skill-item"><i class="fab fa-html5"></i> HTML5</span>
+                        <span class="skill-item"><i class="fab fa-css3-alt"></i> CSS3</span>
+                        <span class="skill-item"><i class="fab fa-js"></i> JavaScript</span>
+                        <span class="skill-item"><i class="fab fa-react"></i> React</span>
+                        <span class="skill-item"><i class="fab fa-node-js"></i> Node.js</span>
+                        <span class="skill-item"><i class="fab fa-figma"></i> Figma</span>
+                        <span class="skill-item"><i class="fas fa-database"></i> SQL</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="container section">
+            <h2 class="section-title fade-in">Projects</h2>
+            <div class="project-grid fade-in">
+                <div class="project-card">
+                    <div class="project-image-placeholder"></div>
+                    <div class="project-info">
+                        <h3>E-commerce Website</h3>
+                        <p>A modern, responsive e-commerce site built with React and Node.js.</p>
+                        <div class="project-links">
+                            <a href="#" target="_blank">Demo <i class="fas fa-external-link-alt"></i></a>
+                            <a href="#" target="_blank">GitHub <i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image-placeholder"></div>
+                    <div class="project-info">
+                        <h3>Task Management App</h3>
+                        <p>A sleek and simple task manager to boost productivity. (JS & LocalStorage)</p>
+                        <div class="project-links">
+                            <a href="#" target="_blank">Demo <i class="fas fa-external-link-alt"></i></a>
+                            <a href="#" target="_blank">GitHub <i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image-placeholder"></div>
+                    <div class="project-info">
+                        <h3>Design Agency Portfolio</h3>
+                        <p>A pixel-perfect portfolio website for a fictional creative agency. (HTML/CSS)</p>
+                        <div class="project-links">
+                            <a href="#" target="_blank">Demo <i class="fas fa-external-link-alt"></i></a>
+                            <a href="#" target="_blank">GitHub <i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+                 <div class="project-card">
+                    <div class="project-image-placeholder"></div>
+                    <div class="project-info">
+                        <h3>Weather Dashboard</h3>
+                        <p>A clean weather app using a third-party API to fetch real-time data.</p>
+                        <div class="project-links">
+                            <a href="#" target="_blank">Demo <i class="fas fa-external-link-alt"></i></a>
+                            <a href="#" target="_blank">GitHub <i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="resume" class="container section">
+            <h2 class="section-title fade-in">Resume</h2>
+            <div class="timeline fade-in">
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <span class="timeline-date">2020 - 2024</span>
+                        <h3>B.Tech in Computer Science</h3>
+                        <p>National Institute of Technology</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <span class="timeline-date">Summer 2023</span>
+                        <h3>Web Developer Intern</h3>
+                        <p>Tech Solutions Inc.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <span class="timeline-date">2022</span>
+                        <h3>Winner, Smart India Hackathon</h3>
+                        <p>Led a team of 4 to develop a prize-winning healthcare solution.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="container section">
+            <h2 class="section-title fade-in">Get In Touch</h2>
+            <div class="contact-content fade-in">
+                <form id="contact-form">
+                    <div class="form-group">
+                        <input type="text" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="cta-button">Send Message</button>
+                </form>
+                <div class="social-links">
+                    <a href="#" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="#" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Sanvi Shaw. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
